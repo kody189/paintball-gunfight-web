@@ -3,9 +3,15 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Paintball Gunfight</title>
+    <title>Paintball Gunfight</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+  <style>
+      html, body { margin:0; padding:0; overflow:hidden; background:#000; }
+      #unity-container.unity-desktop { left:0; top:0; transform:none; width:100vw; height:100vh; }
+      #unity-canvas { width:100% !important; height:100% !important; display:block; }
+      #unity-footer { display:none; }
+    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -115,8 +121,8 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "1280px";
-        fullscreenContainer.style.height = "720px";
+        fullscreenContainer.style.width = "100vw";
+        fullscreenContainer.style.height = "100vh";
       }
 
 
